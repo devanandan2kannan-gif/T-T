@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>For Chacky 🤎</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div id="background"></div>
+
+<div id="petals"></div>
+
+<div id="hearts"></div>
+
+<audio id="music" preload="auto" loop>
+
+<source src="music.mp3" type="audio/mpeg">
+
+</audio>
+
+<div id="app">
+
+<section id="introScreen" class="screen">
+
+<div class="glass">
+
+<div class="flower">🌷</div>
+
+<h1>For Chacky 🤎</h1>
+
+<p>
+
+I made something special just for you.
+
+<br><br>
+
+🎧 Put on your headphones.
+
+<br><br>
+
+Tap Begin when you're ready.
+
+</p>
+
+<button id="startBtn">Begin ❤️</button>
+
+</div>
+
+</section>
+
+<section id="questionScreen" class="screen hidden">
+
+<div class="glass">
+
+<p class="made">
+
+Made with love 🤎
+
+</p>
+
+<div class="flower">🌷</div>
+
+<h2>
+
+Will you go on a date with me?
+
+</h2>
+
+<div class="buttons">
+
+<button id="yesBtn">
+
+YES ❤️
+
+</button>
+
+<button id="noBtn">
+
+NO 🙈
+
+</button>
+
+</div>
+
+<p id="message"></p>
+
+</div>
+
+</section>
+
+<section id="calendarScreen" class="screen hidden">
+
+<div class="glass">
+
+<div class="flower">📅</div>
+
+<h2>Choose a date 🤎</h2>
+
+<input type="date" id="datePicker">
+
+<h3>Pick a time</h3>
+
+<div class="choices">
+
+<button class="timeBtn" data-time="☀️ Morning">
+
+☀️ Morning
+
+</button>
+
+<button class="timeBtn" data-time="🌤 Afternoon">
+
+🌤 Afternoon
+
+</button>
+
+<button class="timeBtn" data-time="🌙 Evening">
+
+🌙 Evening
+
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="envelopeScreen" class="screen hidden">
+
+<div class="glass">
+
+<div id="envelope">💌</div>
+
+<h2>One Last Surprise...</h2>
+
+<p>Tap the envelope</p>
+
+</div>
+
+</section>
+
+<section id="letterScreen" class="screen hidden">
+
+<div class="glass">
+
+<h1 class="letterTitle">
+
+For Chacky 🤎
+
+</h1>
+
+<div id="letterText"></div>
+
+</div>
+
+</section>
+
+<section id="endingScreen" class="screen hidden">
+
+<div class="glass">
+
+<div class="flower">
+
+🤎
+
+</div>
+
+<h1>
+
+Our Date ❤️
+
+</h1>
+
+<p id="summary"></p>
+
+<div class="choices">
+
+<button class="dateChoice">
+
+☕ Coffee
+
+</button>
+
+<button class="dateChoice">
+
+🍰 Dinner
+
+</button>
+
+<button class="dateChoice">
+
+🌇 Sunset Walk
+
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
