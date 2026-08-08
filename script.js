@@ -294,16 +294,13 @@ Thank you for pressing YES.
 I know this website isn't perfect,
 but I made it with all my heart.
 and i really miss you hope we get back together
-like we used to be
- 
+like we used to be i really want to see you and spend time with you again.
+I LOVE YOU SO MUCH MORE ❤️
+And
 I can't wait for
-
 ${selectedDate}
-
 at
-
 ${selectedTime}.
-
 I hope we laugh,
 eat good food,
 make memories,
